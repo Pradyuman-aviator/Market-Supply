@@ -221,6 +221,17 @@ XGBoost trains in **7 seconds**, runs inference in **< 1ms** per order, and achi
 
 ---
 
+## 👥 Contributors
+
+| Contributor | Role |
+|---|---|
+| **Pradyuman** | ML Research · Dataset Analysis · Feature Engineering · Model Training · API Development |
+| **Daksh** | ML Research · Data Pipeline · Model Architecture · Training Infrastructure · Code Review |
+
+> Both contributors worked jointly on the full ML lifecycle — from raw data exploration and preprocessing through model selection, feature engineering, hyperparameter tuning, and deploying the FastAPI inference service.
+
+---
+
 ## 📝 License
 
 Dataset: **CC0 Public Domain**  
